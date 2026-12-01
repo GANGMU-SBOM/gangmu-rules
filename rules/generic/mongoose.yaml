@@ -39,6 +39,8 @@ review:
   - '@gangmu'
   note: Mongoose embedded web server and networking library (the amalgamated mongoose.c and mongoose.h). Cesanta licenses it as GPL-2.0-only or under a commercial licence; the SPDX field records the open-source one and a vendor may hold the commercial one. Covers 7.0 to 7.23.
 identity:
+  bundles:  # libraries this project carries a copy of
+  - generic/micro-ecc
   include:
   - mongoose.c
   - mongoose.h
