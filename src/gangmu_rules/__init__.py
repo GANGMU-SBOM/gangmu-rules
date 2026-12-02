@@ -7,7 +7,7 @@ data, and every line of logic that reads them is in gangmu itself.
 
 from pathlib import Path
 
-__version__ = "2026.11.30"
+__version__ = "2026.12.02"
 
 
 def path() -> Path:
