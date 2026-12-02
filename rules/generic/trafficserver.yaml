@@ -23,6 +23,9 @@ upstream:
   - CVE-2023-30631
   - CVE-2023-33933
 identity:
+  bundles:  # libraries this project carries a copy of
+  - generic/catch2
+  - generic/fastlz
   include:
   - '**/*.c'
   - '**/*.h'

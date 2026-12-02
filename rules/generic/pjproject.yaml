@@ -22,6 +22,8 @@ upstream:
   - CVE-2017-16872
   - CVE-2017-16875
 identity:
+  bundles:  # libraries this project carries a copy of
+  - generic/speex
   include:
   - '**/*.c'
   - '**/*.h'

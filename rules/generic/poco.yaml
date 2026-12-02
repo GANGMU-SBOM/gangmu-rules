@@ -30,6 +30,8 @@ upstream:
     url: https://github.com/pocoproject/poco
     ref: poco-1.15.4-release
 identity:
+  bundles:  # libraries this project carries a copy of
+  - generic/sqlite
   include:
   - '**/*.c'
   - '**/*.h'

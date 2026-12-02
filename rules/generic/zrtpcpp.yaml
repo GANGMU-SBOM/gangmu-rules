@@ -21,6 +21,9 @@ upstream:
   - CVE-2013-2222
   - CVE-2013-2223
 identity:
+  bundles:  # libraries this project carries a copy of
+  - generic/sqlcipher
+  - generic/sqlite
   include:
   - '**/*.c'
   - '**/*.h'

@@ -25,6 +25,8 @@ upstream:
   - CVE-2023-39534
   - CVE-2023-39945
 identity:
+  bundles:  # libraries this project carries a copy of
+  - generic/sqlite
   include:
   - '**/*.c'
   - '**/*.h'

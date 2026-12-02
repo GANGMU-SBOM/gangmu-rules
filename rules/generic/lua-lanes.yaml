@@ -21,6 +21,8 @@ upstream:
     url: https://github.com/LuaLanes/lanes
     ref: v4.0.0
 identity:
+  bundles:  # libraries this project carries a copy of
+  - generic/catch2
   include:
   - '**/*.c'
   - '**/*.h'
